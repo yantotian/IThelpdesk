@@ -83,7 +83,7 @@
     "vite-plugin-svgr": "^5.2.0"
   },
   "optionalDependencies": {
-    "dompurify": "^3.4.16"
+    "dompurify": "^3.5.1"
   },
   "engines": {
     "node": ">=22"
